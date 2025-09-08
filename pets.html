@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pet Adoption - Pet Profiles</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0;}
+    header, footer {background:#f76c6c; color:#fff; text-align:center; padding:1rem;}
+    nav ul {list-style:none; display:flex; justify-content:center; margin:0; padding:0;}
+    nav li {margin:0 15px;}
+    nav a {color:#fff; text-decoration:none;}
+    main {padding:20px;}
+    h2 {color:#f76c6c;}
+    .pets {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+    .pet-card {border:1px solid #ccc; padding:10px; border-radius:8px; width:200px; text-align:center;}
+    .pet-card img {width:100%; border-radius:8px;}
+    .pet-card a {display:inline-block; margin-top:10px; padding:6px 12px; background:#f76c6c; color:#fff; text-decoration:none; border-radius:5px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pet Adoption Center</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="adopt.html">Adopt a Pet</a></li>
+        <li><a href="pets.html">Pet Profiles</a></li>
+        <li><a href="how-to-adopt.html">How to Adopt</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>Pet Profiles</h2>
+    <div class="pets">
+      <div class="pet-card">
+        <img src="images/pet.jpg" alt="Buddy">
+        <h3>Buddy</h3>
+        <p>2 years old, Labrador</p>
+        <a href="pet-detail.html">View Details</a>
+      </div>
+      <div class="pet-card">
+        <img src="images/p2.jpg" alt="Mittens">
+        <h3>Mittens</h3>
+        <p>1 year old, Tabby</p>
+        <a href="pet-detail.html">View Details</a>
+      </div>
+      <div class="pet-card">
+        <img src="images/p3.jpg" alt="Snowball">
+        <h3>Snowball</h3>
+        <p>6 months old, Rabbit</p>
+        <a href="pet-detail.html">View Details</a>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 Pet Adoption Center. All rights reserved.</p>
+  </footer>
+</body>
+</html>
